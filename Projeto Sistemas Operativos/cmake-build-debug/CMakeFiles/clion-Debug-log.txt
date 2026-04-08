@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel -B /home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel/cmake-build-debug
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel/cmake-build-debug

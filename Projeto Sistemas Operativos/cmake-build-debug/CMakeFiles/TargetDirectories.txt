@@ -1,0 +1,4 @@
+/home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel/cmake-build-debug/CMakeFiles/ossim.dir
+/home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel/cmake-build-debug/CMakeFiles/app-io.dir
+/home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/aluno/tmp/tmp.lEziFLDQMJ/so-2025-26-trabalho3-t3-rodrigo-neel/cmake-build-debug/CMakeFiles/rebuild_cache.dir
